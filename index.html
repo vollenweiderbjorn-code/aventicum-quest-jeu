@@ -2081,7 +2081,7 @@ function runSplash(){
 // Endpoint de validation serveur des codes AQUILA (workflow n8n
 // "Aventicum Quest — Validation Code"). Vérifie que le code correspond
 // bien à un paiement réel enregistré, en plus du format local.
-const CODE_VALIDATION_ENDPOINT = 'https://n8n-production-9874d.up.railway.app/webhook/aventicum-validate-code';
+const CODE_VALIDATION_ENDPOINT = 'https://aventicum-quest-api.vollenweiderbjorn.workers.dev/webhook/aventicum-validate-code';
 
 async function submitCode(){
   const code=aqFullCode();
